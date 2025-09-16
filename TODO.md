@@ -1,0 +1,4 @@
+- [x] Update .profile-card-inner transition in components.css for smoother flip (adjust timing function and duration)
+- [x] Ensure backface-visibility is properly set on .profile-card-front and .profile-card-back
+- [x] Add hardware acceleration hints (will-change or translateZ(0)) to improve smoothness
+- [x] Test the flip effect in the browser and adjust if needed
